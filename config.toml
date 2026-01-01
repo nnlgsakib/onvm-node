@@ -1,0 +1,45 @@
+[genesis]
+state_root = ""
+
+[network]
+bootnodes = ["/ip4/185.209.223.6/tcp/37000/p2p/12D3KooWAEtt36Ezxtnv1kA6ZKvbAT96mXc7mkkjz3Gw2eMAoZW1"]
+enable_mdns = false
+max_connections_per_peer = 2
+max_gossip_bytes = 262144
+max_inbound_connections = 200
+max_inbound_streams = 64
+max_total_connections = 256
+min_peers = 1
+require_encryption = true
+
+[network.keep_alive]
+enable = true
+max_failures = 3
+ping_interval_secs = 15
+ping_timeout_secs = 10
+
+[network.memory_throttle]
+enable = true
+max_total_connections_under_pressure = 64
+min_available_mb = 512
+
+[network.pex]
+allow_loopback_addrs = false
+allow_private_addrs = true
+enable = true
+max_addrs_per_peer = 8
+max_peers_shared = 128
+request_interval_secs = 20
+target_peers = 24
+want_peers = 32
+
+[rpc_auth]
+allowed_methods = []
+enable_rpc_auth = true
+nonce_capacity = 10000
+nonce_ttl_ms = 600000
+project_id = "default-project"
+rate_limit_per_minute = 0
+secondary_secret_path = ""
+secret_path = "rpc_auth.secret"
+skew_ms = 300000
